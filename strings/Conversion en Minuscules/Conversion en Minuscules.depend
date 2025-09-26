@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1758810761 source:c:\users\ycode\desktop\day03\strings\conversion en minuscules\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

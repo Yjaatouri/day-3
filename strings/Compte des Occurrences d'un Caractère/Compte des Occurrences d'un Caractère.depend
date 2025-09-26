@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1758800802 source:c:\users\ycode\desktop\day03\strings\compte des occurrences d'un caractère\main.c
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+

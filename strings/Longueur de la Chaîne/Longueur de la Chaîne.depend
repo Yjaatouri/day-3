@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1758794539 source:c:\users\ycode\desktop\day03\strings\longueur de la chaîne\main.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+

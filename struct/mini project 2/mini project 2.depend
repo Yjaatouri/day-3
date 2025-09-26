@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1758903208 source:c:\users\ycode\desktop\day03\struct\mini project 2\main.c
+	<stdio.h>
+	<string.h>
+	<stdlib.h>
+
